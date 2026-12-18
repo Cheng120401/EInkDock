@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20252C"/>
+      <stop offset="100%" stop-color="#111418"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60CDFF"/>
+      <stop offset="100%" stop-color="#0078D4"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Win11 app tile -->
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)" stroke="#39414C" stroke-width="6"/>
+  <!-- Outer display bezel -->
+  <rect x="46" y="54" width="164" height="118" rx="18" fill="#F4F4F1" stroke="#0E1114" stroke-width="6"/>
+  <!-- Right half dark contrast split representing E-Ink / Normal dual mode -->
+  <path d="M128 57 H192 A15 15 0 0 1 207 72 V154 A15 15 0 0 1 192 169 H128 Z" fill="#1D2229"/>
+  <!-- Crisp typography lines on paper side -->
+  <rect x="64" y="80" width="46" height="10" rx="5" fill="#15181C"/>
+  <rect x="64" y="102" width="46" height="10" rx="5" fill="#15181C"/>
+  <rect x="64" y="124" width="32" height="10" rx="5" fill="#4B535E"/>
+  <!-- Warm/Fluent dot accent on LCD side -->
+  <circle cx="168" cy="113" r="22" fill="url(#accent)"/>
+  <circle cx="168" cy="113" r="9" fill="#141A21"/>
+  <!-- Minimalist dock stand -->
+  <rect x="86" y="190" width="84" height="14" rx="7" fill="url(#accent)"/>
+</svg>

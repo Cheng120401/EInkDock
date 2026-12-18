@@ -1,0 +1,21 @@
+# Build outputs & local runtime state
+dist/
+build/
+out/
+state/
+状态/
+*.exe
+*.pdb
+*.log
+*.tmp
+*.previous
+wallpaper-backups/
+verify-*/
+live-*/
+
+# Editor & OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
