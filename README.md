@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-11%20%2F%2010%20x64-0078D4?style=flat-square&logo=windows" alt="Windows 11 / 10 x64">
   <img src="https://img.shields.io/badge/Runtime-.NET%20Framework%204.x%20(Built--in)-512BD4?style=flat-square" alt=".NET Framework 4.x">
-  <img src="https://img.shields.io/badge/Size-~258%20KB%20Single%20EXE-2EA043?style=flat-square" alt="Single EXE">
+  <img src="https://img.shields.io/badge/Size-~304%20KB%20Single%20EXE-2EA043?style=flat-square" alt="Single EXE">
   <img src="https://img.shields.io/badge/Privileges-No%20Admin%20Required-informational?style=flat-square" alt="No Admin">
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License">
 </p>
@@ -31,7 +31,7 @@ Using an external E-Ink monitor (such as DASUNG Paperlike, BOOX Mira / Mira Pro,
 - Toggling Windows High Contrast repeatedly can break desktop icon labels (white-on-white), corrupt wallpapers, reset cursors, or leave stale theme caches behind.
 - Standard LCD screens lack a unified, non-intrusive eye-care setup that automatically pauses whenever you dock onto E-Ink.
 
-**EInkDock** solves the entire workflow in a single **~258 KB portable `.exe`** with **zero external dependencies**, **zero network calls**, and **zero administrator rights**.
+**EInkDock** solves the entire workflow in a single **~304 KB portable `.exe`** with **zero external dependencies**, **zero network calls**, and **zero administrator rights**.
 
 ---
 
@@ -143,7 +143,7 @@ cd EInkDock
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Build.ps1
 ```
 
-Output: `dist\EInkDock.exe` (~258 KB, x64) and `dist\EInkDock.exe.sha256`.
+Output: `dist\EInkDock.exe` (~304 KB, x64) and `dist\EInkDock.exe.sha256`.
 
 ---
 

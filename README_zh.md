@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-11%20%2F%2010%20x64-0078D4?style=flat-square&logo=windows" alt="Windows 11 / 10 x64">
   <img src="https://img.shields.io/badge/运行环境-.NET%20Framework%204.x%20(系统自带)-512BD4?style=flat-square" alt=".NET Framework 4.x">
-  <img src="https://img.shields.io/badge/体积-~258%20KB%20单文件-2EA043?style=flat-square" alt="单文件绿色版">
+  <img src="https://img.shields.io/badge/体积-~304%20KB%20单文件-2EA043?style=flat-square" alt="单文件绿色版">
   <img src="https://img.shields.io/badge/权限-无需管理员权限-informational?style=flat-square" alt="无需管理员">
   <img src="https://img.shields.io/badge/协议-MIT-blue?style=flat-square" alt="MIT 协议">
 </p>
@@ -31,7 +31,7 @@
 - 频繁手动开关 Windows 高对比度容易引发桌面图标白字白底、壁纸丢失、鼠标指针错乱或主题缓存残留；
 - 普通 LCD 的护眼滤镜、压暗、硬件亮度与夜间模式分散在各处，切到墨水屏时又必须全部暂停以免干扰黑白显示。
 
-**EInkDock** 用一个仅 **~258 KB 的绿色单文件 `.exe`** 搞定全部链路：**零第三方依赖、零联网、无需安装、无需管理员权限**。
+**EInkDock** 用一个仅 **~304 KB 的绿色单文件 `.exe`** 搞定全部链路：**零第三方依赖、零联网、无需安装、无需管理员权限**。
 
 ---
 
@@ -143,7 +143,7 @@ cd EInkDock
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/Build.ps1
 ```
 
-编译产物位于 `dist\EInkDock.exe`（~258 KB，x64）及对应的 `dist\EInkDock.exe.sha256` 校验文件。
+编译产物位于 `dist\EInkDock.exe`（~304 KB，x64）及对应的 `dist\EInkDock.exe.sha256` 校验文件。
 
 ---
 
